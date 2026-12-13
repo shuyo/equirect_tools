@@ -1,0 +1,14 @@
+# torch / torchvision は CUDA 版を先に入れる（README 参照）
+ultralytics
+opencv-python
+numpy
+# ProPainter 用
+av
+addict
+einops
+scipy
+scikit-image
+imageio-ffmpeg
+timm
+yapf
+matplotlib
