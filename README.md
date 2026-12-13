@@ -11,7 +11,7 @@
 
 ## サンプル
 
-どれも DJI Osmo 360 で撮った素材から作りました（ここに載せているのは縮小版です）。
+どれも DJI Osmo 360 で撮った素材から作りました。ここに載せているのは縮小版で、フル解像度版は [Releases の samples-v1](https://github.com/shuyo/equirect_tools/releases/tag/samples-v1) にあります。
 VR180 の画像はファイル名の末尾が `_180x180_3dh` なので、ダウンロードして DeoVR や Skybox などの VR ビューアで開くと立体で見られます。
 
 ### 上高地（remove_people → vr180_video.py）
@@ -24,9 +24,13 @@ remove_people で通行人を消してから、vr180_video.py で VR180 にし�
 
 ![上高地・VR180](samples/kamikochi_vr180_180x180_3dh.jpg)
 
+[フル解像度版（7680×3840, 3.1 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/kamikochi_vr180_180x180_3dh.jpg)
+
 ### ミャクミャク（remove_people → vr180_video.py）
 
 ![ミャクミャク・VR180](samples/myakumyaku_vr180_180x180_3dh.jpg)
+
+[フル解像度版（7680×3840, 2.5 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/myakumyaku_vr180_180x180_3dh.jpg)
 
 ### 唐招提寺（vr180_stills.py）
 
@@ -34,11 +38,15 @@ remove_people で通行人を消してから、vr180_video.py で VR180 にし�
 
 ![唐招提寺・VR180](samples/toshodaiji_vr180_180x180_3dh.jpg)
 
+[フル解像度版（15520×7760, 21.2 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/toshodaiji_vr180_180x180_3dh.jpg)
+
 ### JR 茨木駅前（vr180_video.py）
 
 横にパンしながら撮った 360 度動画の 2 フレームから、vr180_video.py で VR180 にしたもの:
 
 ![JR 茨木駅前・VR180](samples/jr_ibaraki_vr180_180x180_3dh.jpg)
+
+[フル解像度版（7680×3840, 2.5 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/jr_ibaraki_vr180_180x180_3dh.jpg)
 
 ### 松本城（vr180_video.py → LaMa）
 
@@ -46,11 +54,15 @@ remove_people ではうまく消えなかったので、vr180_video.py で VR180
 
 ![松本城・VR180](samples/matsumoto_castle_vr180_180x180_3dh.jpg)
 
+[フル解像度版（7680×3840, 5.6 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/matsumoto_castle_vr180_180x180_3dh.jpg)
+
 ### 大塚国際美術館（vr180_stills.py → LaMa）
 
 静止画 2 枚から vr180_stills.py で VR180 にし、LaMa で人物を消したもの:
 
 ![大塚国際美術館・VR180](samples/otsuka_museum_vr180_180x180_3dh.jpg)
+
+[フル解像度版（15520×7760, 11.0 MB）](https://github.com/shuyo/equirect_tools/releases/download/samples-v1/otsuka_museum_vr180_180x180_3dh.jpg)
 
 LaMa はこのリポジトリには含まれていません（手作業での仕上げに使ったツールです）。
 
